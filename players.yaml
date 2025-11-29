@@ -1,0 +1,13 @@
+---
+- firstName: "Ім'я1"
+  lastName: "Прізвище1"
+  position: "FORWARD"
+  number: 11
+- firstName: "Ім'я2"
+  lastName: "Прізвище2"
+  position: "FORWARD"
+  number: 12
+- firstName: "Ім'я3"
+  lastName: "Прізвище3"
+  position: "FORWARD"
+  number: 13

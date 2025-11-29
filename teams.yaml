@@ -1,0 +1,7 @@
+---
+- name: "Динамо"
+  sport: "Футбол"
+  players: []
+- name: "Шахтар"
+  sport: "Футбол"
+  players: []
